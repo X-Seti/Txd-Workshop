@@ -1,6 +1,7 @@
-#this belongs in root /ChangeLog.md - Version: 236
+#this belongs in root /ChangeLog.md - Version: 237
 
 - Nov 19 2026 - TXD alpha: warning samples whole image, skips binary masks; empty alpha name restores old name (from nebi23 PR 2).
+- Nov 19 2026 - TXD Ctrl+I imports multiple images (from nebi23 PR 3).
 ## Nov 02 2026 - Licence
 - LICENSE changed from GPL v3 to MIT, same as the other IMG Factory tools.
 
