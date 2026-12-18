@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-#this belongs in apps/components/DP5_Workshop/dp5_workshop.py - Version: 118
+#this belongs in apps/components/DP5_Workshop/dp5_workshop.py - Version: 119
 # X-Seti - July 07 2026 - Deluxe Paint 5 Clone - Img Factory 1.6 bitmap editor.
 #
 # Merged from:
@@ -657,7 +657,11 @@ from apps.components.DP5_Workshop.depends.dp5_mask_tools import clash_cells, gra
 # _TextToolCornerPanel.current_effect
 # _TextToolCornerPanel.current_font
 App_name = "DP5 Workshop"
-App_build = "July 16 26 50 (Build 377) Vers 59"
+App_release      = 377                              # raise by hand for each release
+App_file_version = 119                             # must match Version: N at the top (tests/test_app_build.py)
+App_build        = f"{App_release}.{App_file_version}"   # e.g. 377.N
+App_date         = "July 16 2026"
+Build            = f"Build {App_build}"
 DEBUG_STANDALONE = False
 
 # - Tool IDs
