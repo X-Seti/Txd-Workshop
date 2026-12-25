@@ -1,4 +1,4 @@
-#this belongs in methods/imgfactory_ui_settings.py - Version: 9
+#this belongs in methods/imgfactory_ui_settings.py - Version: 10
 # X-Seti - February04 2026 - IMG Factory 1.6 - IMG Factory Settings Dialog
 
 """
@@ -72,7 +72,7 @@ class IMGFactorySettingsDialog(QDialog): #vers 2
         tabs.addTab(self._create_ui_tab(), "UI")
         tabs.addTab(self._create_file_window_tab(), "File Window")
         tabs.addTab(self._create_advanced_tab(), "Advanced")
-        tabs.addTab(self._create_right_panel_tab(), "Right Panel")
+        tabs.addTab(self._create_buttonpanel_tab(), "Panel")
         tabs.addTab(self._create_debug_log_tab(), "Debug Log")
 
         main_layout.addWidget(tabs)
@@ -282,7 +282,7 @@ class IMGFactorySettingsDialog(QDialog): #vers 2
         layout.addStretch()
         return widget
 
-    def _create_ui_tab(self): #vers 3
+    def _create_ui_tab(self): #vers 4
         """Create UI mode settings tab with SVG icon previews"""
         widget = QWidget()
         layout = QVBoxLayout(widget)
@@ -304,7 +304,7 @@ class IMGFactorySettingsDialog(QDialog): #vers 2
 
         # Restart required notice
         from PyQt6.QtWidgets import QLabel as _QL
-        self._restart_notice = _QL("⚠  Restart required for UI mode changes to take effect")
+        self._restart_notice = _QL(" Restart required for UI mode changes to take effect")
         self._restart_notice.setStyleSheet("color: #f90; font-size: 10px; padding: 4px;")
         self._restart_notice.setVisible(False)
 
@@ -640,7 +640,7 @@ class IMGFactorySettingsDialog(QDialog): #vers 2
 
         return button_layout
 
-    def _create_right_panel_tab(self): #vers 1
+    def _create_buttonpanel_tab(self): #vers 1
         """Right Panel — button height, spacing, display mode for the IMG/Entries/Options sections."""
         from PyQt6.QtWidgets import QSlider
         widget = QWidget()
